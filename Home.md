@@ -6,14 +6,14 @@
 
 ## Features
 
-### Authority
+### [[Authority|Authority]]
 Hand out control of your MPA settings to others or revoke your own access.
 
 ### Profile
 Settings relating to the overall theme of your experience using MPA.
 
-### Clicker
+### [[Clicker|Clicker]]
 Give your pet immediate positive reinforcement with clicker training.
 
-### Virtual Pet
+### [[Virtual Pet|Virtual-Pet]]
 Become a virtual pet! Requiring food, water, sleep, and affection.
