@@ -28,6 +28,11 @@ This section will be used to display how hungry, thirsty, sleepy, and low on att
 
 * You can change the location of the HUD and if it displays the exact number value to fit your aesthetic.
 * Display the virtual pet stats of others is only for you viewing others. It does not limit others from seeing your stats.
+* Each value will display its own circle that is full at 100% and empty at 0%
+  * Food - Orange🟠
+  * Water - Blue🔵
+  * Sleep - Purple🟣
+  * Affection - Pink🩷
 
 *The HUD is linked to the arousal bar display. So if you have a BCX rule hiding UI or you toggle the "Show / hide character icons" button, the HUD will not display.
 
