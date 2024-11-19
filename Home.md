@@ -2,7 +2,13 @@
 
 ## Installation
  - Violentmonkey or Tampermonkey: Clicking on the loader link will take you a page to install the script. Make sure the script is enabled.
+    - Stable: https://github.com/MayaTheFoxy/MPA/raw/refs/heads/main/loaders/mpaStable.user.js
+    - Dev: https://github.com/MayaTheFoxy/MPA/raw/refs/heads/main/loaders/mpaDev.user.js
  - Bookmarklet: Make a new bookmark, name it MPA or whatever you want. For the URL paste in the `javascript:(...`
+    - Stable`javascript:(()=>{fetch("https://mayathefoxy.github.io/MPA/stableBundle.js").then(r=>r.text()).then(r=>eval(r));})();`
+    - Dev: `javascript:(()=>{fetch("https://mayathefoxy.github.io/MPA/devBundle.js").then(r=>r.text()).then(r=>eval(r));})();`
+
+Stable vs dev? All new features are pushed to dev first to work out any kinks. Dev branch will have experimental and potentially buggy content. Choose this one if you want all the content at the small risk of a worse experience. Pick stable if you hate bugs. If you find an issue in either branch, please report it!
 
 ## Features
 
