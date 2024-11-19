@@ -12,10 +12,11 @@ Stable vs dev? All new features are pushed to dev first to work out any kinks. D
 
 ## Features
 
+
 ### [[Authority|Authority]]
 Hand out control of your MPA settings to others or revoke your own access.
 
-### Profile
+### [[Profile|Profile]]
 Settings relating to the overall theme of your experience using MPA.
 
 ### [[Clicker|Clicker]]
@@ -23,3 +24,6 @@ Give your pet immediate positive reinforcement with clicker training.
 
 ### [[Virtual Pet|Virtual-Pet]]
 Become a virtual pet! Requiring food, water, sleep, and affection.
+
+### [[Miscellaneous|Miscellaneous]]
+For things I don't know where else to put.
