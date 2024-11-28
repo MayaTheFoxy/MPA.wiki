@@ -1,10 +1,10 @@
 # Maya's Petplay Additions
 
 ## Installation
- - Violentmonkey or Tampermonkey: Clicking on the loader link will take you a page to install the script. Make sure the script is enabled.
+ - Violentmonkey or Tampermonkey: Clicking on the loader link will take you a page to install the script. Make sure the script is enabled. If you are logged into the club when you install, you will need to refresh the page for it to load.
     - Stable: https://github.com/MayaTheFoxy/MPA/raw/refs/heads/main/loaders/mpaStable.user.js
     - Dev: https://github.com/MayaTheFoxy/MPA/raw/refs/heads/main/loaders/mpaDev.user.js
- - Bookmarklet: Make a new bookmark, name it MPA or whatever you want. For the URL paste in the `javascript:(...`
+ - Bookmarklet: Make a new bookmark, name it MPA or whatever you want. You will need to use the bookmarklet each time you log into the club. For the URL paste in the `javascript:(...`
     - Stable`javascript:(()=>{fetch("https://mayathefoxy.github.io/MPA/stableBundle.js").then(r=>r.text()).then(r=>eval(r));})();`
     - Dev: `javascript:(()=>{fetch("https://mayathefoxy.github.io/MPA/devBundle.js").then(r=>r.text()).then(r=>eval(r));})();`
 
