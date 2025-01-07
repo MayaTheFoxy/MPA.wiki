@@ -51,3 +51,5 @@ Current conditions include:
 | Skill Nerf       | Affection     | Depending on your current affection your skills will get a modifier to their effectiveness down to -5 |
 | Hearing Loss     | Food          | When you are starving, you don't care what people have to say, you want food, NOW!                    |
 | Slow Leave       | Food          | You don't want to go out, you want to eat.                                                            |
+| Orgasm           | Water         | Every time you orgasm you lose some (5%) hydration                                                    |
+| Orgasm           | Sleep         | Every time you orgasm you lose some (5%) energy                                                       |
