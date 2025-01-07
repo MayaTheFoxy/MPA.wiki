@@ -1,3 +1,6 @@
+## Notifications
+By default you, the player will be notified via a chat messages that disappears after 30 seconds, that lets you know when someone is looking at your MPA settings. You can toggle this off, which will prevent you from seeing if people are looking at your settings. Others will still see you are viewing their settings if they have the setting enabled. You will receive another notification if any settings are changed, and what module(s) they belong to.
+
 ## Authority Hierarchy
 From highest authority to lowest. Anyone in a group at the set level or higher is authorized. Ex: If set to Lovers, Anyone in the Lovers, Owners, or Clubowner group is authorized to make changes. Self is handled differently on this page so that one can be locked out of changing their own settings.
 1. Self
