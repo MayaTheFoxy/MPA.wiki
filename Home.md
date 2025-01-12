@@ -10,8 +10,11 @@
 
 Stable vs dev? All new features are pushed to dev first to work out any kinks. Dev branch will have experimental and potentially buggy content. Choose this one if you want all the content at the small risk of a worse experience. Pick stable if you hate bugs. If you find an issue in either branch, please report it!
 
-## Features
+## Discord
 
+Join the [MPA Discord](https://discord.gg/9GHwmHEMAS)! Report bugs or errors, suggest new ideas, or chat and get ideas with other petplay lovers.
+
+## Features
 
 ### [[Authority|Authority]]
 Hand out control of your MPA settings to others or revoke your own access.
