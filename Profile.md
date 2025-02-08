@@ -10,11 +10,27 @@ Normal hearing ([[MBS|https://github.com/bananarama92/MBS]]): `Hoo ih mmih goomh
 Pet hearing: `Hoo ih mmih good girl? Kitty ih! Yhe she ih. Walk oo ovhehh mmih lap anmh kamhal wiuh mmee yhoo adorable kitty. IH havh ay nyhoo toy fhawuh yhoo oo play wiuh~`
 
 ## Pet Speaking
-Will automatically add the listed pet sounds into your normal speech. On average 1/20 words will add a pet sound. If a pet sounds is not made in the entire sentence or speech, a pet sound will be appended to the end.
+Will automatically add the listed pet sounds into your normal speech. Can vary how often pet sounds are injected see table below.
+
+| Strength | Sound Every X Words (Average) | Will always make pet sound when speaking |
+|----------|-------------------------------|------------------------------------------|
+| Low      | 100                           | False                                    |
+| Medium   | 40                            | False                                    |
+| High     | 20                            | True                                     |
+| Max      | 8                             | True                                     |
+
 
 Can use your BCX mandatory words list instead which will make it so you never fail to comply with the rule again! Rule does not need to be active to use the mandatory words from BCX.
 
 Any words that would not be allowed from by banned BCX words will not be added as a pet sound.
+
+## Pet Gagging
+Has 4 modes: Off, First, Last, and Replace. 
+
+* Off: no pet gagging
+* First: Your speech will have some (based on selected pet gagging strength and gag intensity) words turned into pet sounds. Then that new speech will be & garbled again using BC gagging. Ex: "Hello" -> "Meow" -> "Mmmm"
+* Second: Your speech will be muffled first then pet sounds will be applied: Ex: "Hello" -> "Mmmmm" -> "Meow"
+* Replace: Regular gagging will not apply. Ex: "Hello" -> "Meow"
 
 # Hardcore Mode
 This will automatically set the following options will be changed and prevent you or those with the proper authority from changing them back unless Hardcore Mode is disabled first.
@@ -30,3 +46,5 @@ This will automatically set the following options will be changed and prevent yo
 * Enable VPC Affection will debuff skills based on its level
 * Enable VPC Hearing become sharder the hungrier you are
 * Enable VPC Takes longer to leave the room when hungry
+* Enable VPC Orgasm drains sleep
+* Enable VPC Orgasm drains water
