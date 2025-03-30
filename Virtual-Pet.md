@@ -47,6 +47,7 @@ Current conditions include:
 | Affection Gain   | Food & Water  | The lower your combined food and water level, the less affection you gain per activity                |
 | Darkening Vision | Sleep         | When very sleepy, your eyes droop and everything becomes darker                                       |
 | Passout          | Sleep         | When sleep reaches 0, you collapse from exhaustion, forcing you to take a break and recover           |
+| LSCG Passout     | Sleep         | Use LSCG's passout when sleep reaches 0 instead of MPA's                                              |
 | Skill Buff       | Affection     | Depending on your current affection, your skills will get a modifier to their effectiveness up to +5  |
 | Skill Nerf       | Affection     | Depending on your current affection your skills will get a modifier to their effectiveness down to -5 |
 | Hearing Loss     | Food          | When you are starving, you don't care what people have to say, you want food, NOW!                    |
