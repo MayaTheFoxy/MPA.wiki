@@ -22,6 +22,12 @@ The option for stats draining when logged out of the club means that food, water
 
 There are modifiers that make gaining or losing each of the above mentioned more or less effective. Generally, the more pet-like you behave while doing an activity that modifies your stats, the more effective it will be.
 
+### Sex Pet
+
+These options will allow your pet to gain food by *eating* someone out. Such as licking, kissing, nibbling, or sucking on a persons pussy, clit, dick, or butt. Hydration is gained if the receiver of oral sex orgasms within 90 seconds of the activity.
+
+Can disable normal means of gaining food and water (bowls, cups, popcorn, etc). Requiring the pet to perform oral sex if they want to gain food or water instead.
+
 # Virtual Pet HUD
 
 This section will be used to display how hungry, thirsty, sleepy, and low on attention you and others are.
