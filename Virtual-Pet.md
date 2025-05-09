@@ -39,8 +39,9 @@ This section will be used to display how hungry, thirsty, sleepy, and low on att
   * Water - Blue🔵
   * Sleep - Purple🟣
   * Affection - Pink🩷
+* In case you forget, you can over any of the stat circles and it will say what the relevant stat is and the exact current value.
 
-*The HUD is linked to the arousal bar display. So if you have a BCX rule hiding UI or you toggle the "Show / hide character icons" button, the HUD will not display.
+*The HUD is linked to the arousal bar display. So if you have a BCX rule hiding UI or you toggle the "Show / hide character icons" button, the HUD will not display. Alternatively you can enable the always display option which will do as it says, always displaying the hud. Regardless of photo mode or hidden UI.
 
 # Virtual Pet Conditions
 
