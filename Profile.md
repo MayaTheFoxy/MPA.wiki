@@ -48,3 +48,7 @@ This will automatically set the following options will be changed and prevent yo
 * Enable VPC Takes longer to leave the room when hungry
 * Enable VPC Orgasm drains sleep
 * Enable VPC Orgasm drains water
+
+## Bell Jingle on Movement
+
+Has 5 modes: Off, Low, Medium, High, and Max. When moving around a map, changing pose in which your height changes (ex: standing -> kneeling), or keywords in emotes like "wiggles" or "runs", the bells you wear will jingle. The chance a bell jingle on each potential activity is based on the strength you have selected and how many bells you are wearing.
