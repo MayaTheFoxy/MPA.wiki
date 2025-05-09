@@ -14,3 +14,4 @@
 - Flick bell on collar and collar accessories, must wear bell. Bell ring sound plays based on BC audio settings.
 - Flick bell on nipples, must wear bell nipple clamps or bell piercings. Bell ring sound plays based on BC audio settings.
 - Flick bell on clit, must wear round clit piercing with bell. Bell ring sound plays based on BC audio settings.
+- Stomp Once or Twice, must be wearing pony boots.
