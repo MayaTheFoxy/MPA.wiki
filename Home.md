@@ -1,6 +1,7 @@
 # Maya's Petplay Additions
 
 ## Installation
+ - FUSAM: Open the FUSAM addon manager, search for MPA and select the version you want to use, Stable or Dev.
  - Violentmonkey or Tampermonkey: Clicking on the loader link will take you a page to install the script. Make sure the script is enabled. If you are logged into the club when you install, you will need to refresh the page for it to load.
     - Stable: https://github.com/MayaTheFoxy/MPA/raw/refs/heads/main/loaders/mpaStable.user.js
     - Dev: https://github.com/MayaTheFoxy/MPA/raw/refs/heads/main/loaders/mpaDev.user.js
